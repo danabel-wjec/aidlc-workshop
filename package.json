@@ -1,0 +1,22 @@
+{
+  "name": "flappy-kiro",
+  "version": "1.0.0",
+  "description": "Flappy Kiro — a Pac-Man themed Flappy Bird clone featuring Ghosty the ghost",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "3.2.7",
+    "fast-check": "4.9.0",
+    "jsdom": "29.1.1",
+    "typescript": "5.4.5",
+    "vite": "6.4.3",
+    "vitest": "3.2.7"
+  }
+}
